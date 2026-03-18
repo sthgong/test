@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏 - Snake Game</title>
+    <link rel="stylesheet" href="snake.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-header">
+            <h1>贪吃蛇游戏</h1>
+            <div class="score-board">
+                <span>得分: <span id="score">0</span></span>
+                <span>最高分: <span id="highScore">0</span></span>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+            <div id="gameOver" class="game-over hidden">
+                <h2>游戏结束!</h2>
+                <p>最终得分: <span id="finalScore">0</span></p>
+                <button id="restartBtn">重新开始</button>
+            </div>
+            <div id="startScreen" class="start-screen">
+                <h2>贪吃蛇游戏</h2>
+                <p>使用方向键控制蛇的移动</p>
+                <button id="startBtn">开始游戏</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <h3>游戏控制:</h3>
+            <ul>
+                <li>↑ 上箭头 - 向上移动</li>
+                <li>↓ 下箭头 - 向下移动</li>
+                <li>← 左箭头 - 向左移动</li>
+                <li>→ 右箭头 - 向右移动</li>
+                <li>空格键 - 暂停/继续游戏</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="snake.js"></script>
+</body>
+</html>
